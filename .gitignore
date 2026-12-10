@@ -12,15 +12,23 @@ coverage
 
 # logs
 logs
-_.log
-report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+*.log
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
-# dotenv environment variable files
+# dotenv environment variable files (.env.example stays tracked)
 .env
 .env.development.local
 .env.test.local
 .env.production.local
 .env.local
+
+# CI artifacts (Jenkins / Trivy)
+.trivy-cache
+trivy-results.sarif
+latest-app.zip
+
+# Vercel CLI
+.vercel
 
 # caches
 .eslintcache
